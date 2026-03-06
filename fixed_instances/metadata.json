@@ -1,0 +1,25 @@
+{
+  "seed": 42,
+  "instances": {
+    "tsp": {
+      "hard": 20,
+      "easy": 60,
+      "mid": 60
+    },
+    "bpp": {
+      "hard": 20,
+      "easy": 60,
+      "mid": 60
+    },
+    "fssp": {
+      "hard": 10,
+      "easy": 30,
+      "mid": 30
+    },
+    "cvrp": {
+      "hard": 20,
+      "easy": 60,
+      "mid": 60
+    }
+  }
+}

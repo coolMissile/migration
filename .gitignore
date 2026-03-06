@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Runtime artifacts
+results/
+*.log
+
+# Large local artifacts
+*.pdf
+tsp1000_dataset_final.json
+fixed_instances/TSP*.json
+fixed_instances/tsp/hard.json
+fixed_instances/tsp/mid.json
+
+# OS
+.DS_Store
